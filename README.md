@@ -2,15 +2,15 @@ Here are all the features of my bus:
 
 ### OLED Bus Display & Interactive Features
 
-- **OLED Display**: Shows scrolling text for the upcoming stop, bus number, and the route’s first and last stops.
-- **Audio Announcements**: A DFPlayer Mini with speaker plays the next stop in Japanese when a button is pressed.
-- **Motion Control**: A single switch activates a motor powered by 5V and Ground, driving the bus slowly forward.
+- **OLED Display**: Shows scrolling text for the upcoming stop, bus number, and the route’s first and last stops, however I chopped a few stops of the start and finish destinations as they were too long.
+- **Audio Announcements**: A DFPlayer Mini with speaker plays the next stop in Japanese of the bus's real stop when a button is pressed and also when doors open and close.
+- **Motor Control**: A single switch activates a motor powered by 5V and Ground, driving the bus slowly forward.
 - **Realistic Doors**:
-  - **Sliding Double Doors**: Designed in Tinkercad and 3D printed; operated by one servo for synchronized movement.
-  - **Front Door**: Simpler mechanical design.
-  - Both doors open/close via switches and trigger corresponding Japanese sound effects ("opening" and "closing").
-- **Enhanced Immersion**:
-  - Extra buttons activate interior lights, a horn honk, and a “door closing” alarm.
+  - **Sliding Double Doors**: Designed in Tinkercad and 3D printed, operated by one servo for synchronized movement and uses a gear and gear rack mechanism to open both in opposite directions.
+  - **Front Door**: Simpler mechanical design where the door is just hot glued to the servo's arm.
+  - Both doors open/close via switches and trigger corresponding Japanese audio tracks ("opening" and "closing").
+- **Other Side Features**:
+  - Extra buttons activate exterior lights (toggle), a horn (toggle), and a "next stop" indication.
  
 Below I have added some pictures, and at the very bottom, there is a circuit diagram creatd in Fritzing!
 
